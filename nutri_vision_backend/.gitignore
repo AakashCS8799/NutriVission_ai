@@ -1,0 +1,27 @@
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment & Secrets
+.venv/
+.env
+cookies.txt
+
+# SQLite Database & Flask Instance
+*.db
+*.sqlite3
+instance/
+*.log
+
+# AI Model Weights & Uploads
+*.h5
+*.pth
+*.pt
+*.onnx
+uploads/
+
+# Editor & OS Files
+.vscode/
+.DS_Store
+Thumbs.db

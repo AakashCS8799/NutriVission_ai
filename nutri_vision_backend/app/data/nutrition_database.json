@@ -1,0 +1,227 @@
+{
+  "burger": {
+    "class_name": "burger",
+    "display_name": "Burger",
+    "calories_per_100g": 265.0,
+    "protein_per_100g": 11.2,
+    "carbs_per_100g": 29.5,
+    "fat_per_100g": 11.4,
+    "default_portion_g": 180.0
+  },
+  "butter_naan": {
+    "class_name": "butter_naan",
+    "display_name": "Butter Naan",
+    "calories_per_100g": 318.0,
+    "protein_per_100g": 8.6,
+    "carbs_per_100g": 51.2,
+    "fat_per_100g": 8.9,
+    "default_portion_g": 90.0
+  },
+  "chai": {
+    "class_name": "chai",
+    "display_name": "Masala Chai",
+    "calories_per_100g": 68.0,
+    "protein_per_100g": 2.1,
+    "carbs_per_100g": 9.5,
+    "fat_per_100g": 2.4,
+    "default_portion_g": 150.0
+  },
+  "chapati": {
+    "class_name": "chapati",
+    "display_name": "Chapati (Roti)",
+    "calories_per_100g": 297.0,
+    "protein_per_100g": 9.6,
+    "carbs_per_100g": 59.8,
+    "fat_per_100g": 1.5,
+    "default_portion_g": 80.0
+  },
+  "chole_bhature": {
+    "class_name": "chole_bhature",
+    "display_name": "Chole Bhature",
+    "calories_per_100g": 248.0,
+    "protein_per_100g": 7.4,
+    "carbs_per_100g": 31.8,
+    "fat_per_100g": 10.2,
+    "default_portion_g": 250.0
+  },
+  "dal_makhani": {
+    "class_name": "dal_makhani",
+    "display_name": "Dal Makhani",
+    "calories_per_100g": 142.0,
+    "protein_per_100g": 5.8,
+    "carbs_per_100g": 14.5,
+    "fat_per_100g": 6.7,
+    "default_portion_g": 200.0
+  },
+  "dhokla": {
+    "class_name": "dhokla",
+    "display_name": "Khaman Dhokla",
+    "calories_per_100g": 160.0,
+    "protein_per_100g": 6.5,
+    "carbs_per_100g": 25.0,
+    "fat_per_100g": 3.6,
+    "default_portion_g": 120.0
+  },
+  "fried_rice": {
+    "class_name": "fried_rice",
+    "display_name": "Veg Fried Rice",
+    "calories_per_100g": 174.0,
+    "protein_per_100g": 3.6,
+    "carbs_per_100g": 28.4,
+    "fat_per_100g": 5.1,
+    "default_portion_g": 200.0
+  },
+  "idli": {
+    "class_name": "idli",
+    "display_name": "Idli",
+    "calories_per_100g": 146.0,
+    "protein_per_100g": 4.9,
+    "carbs_per_100g": 30.2,
+    "fat_per_100g": 0.4,
+    "default_portion_g": 150.0
+  },
+  "jalebi": {
+    "class_name": "jalebi",
+    "display_name": "Jalebi",
+    "calories_per_100g": 395.0,
+    "protein_per_100g": 2.4,
+    "carbs_per_100g": 64.0,
+    "fat_per_100g": 14.5,
+    "default_portion_g": 60.0
+  },
+  "kaathi_rolls": {
+    "class_name": "kaathi_rolls",
+    "display_name": "Kaathi Roll",
+    "calories_per_100g": 226.0,
+    "protein_per_100g": 9.8,
+    "carbs_per_100g": 26.2,
+    "fat_per_100g": 9.1,
+    "default_portion_g": 180.0
+  },
+  "kadai_paneer": {
+    "class_name": "kadai_paneer",
+    "display_name": "Kadai Paneer",
+    "calories_per_100g": 198.0,
+    "protein_per_100g": 10.8,
+    "carbs_per_100g": 6.4,
+    "fat_per_100g": 14.5,
+    "default_portion_g": 180.0
+  },
+  "kulfi": {
+    "class_name": "kulfi",
+    "display_name": "Kulfi",
+    "calories_per_100g": 238.0,
+    "protein_per_100g": 5.6,
+    "carbs_per_100g": 27.5,
+    "fat_per_100g": 11.8,
+    "default_portion_g": 80.0
+  },
+  "masala_dosa": {
+    "class_name": "masala_dosa",
+    "display_name": "Masala Dosa",
+    "calories_per_100g": 206.0,
+    "protein_per_100g": 4.6,
+    "carbs_per_100g": 31.0,
+    "fat_per_100g": 7.1,
+    "default_portion_g": 180.0
+  },
+  "momos": {
+    "class_name": "momos",
+    "display_name": "Steamed Momos",
+    "calories_per_100g": 168.0,
+    "protein_per_100g": 7.5,
+    "carbs_per_100g": 25.6,
+    "fat_per_100g": 3.8,
+    "default_portion_g": 150.0
+  },
+  "paani_puri": {
+    "class_name": "paani_puri",
+    "display_name": "Paani Puri",
+    "calories_per_100g": 215.0,
+    "protein_per_100g": 4.2,
+    "carbs_per_100g": 34.0,
+    "fat_per_100g": 6.8,
+    "default_portion_g": 120.0
+  },
+  "pakode": {
+    "class_name": "pakode",
+    "display_name": "Pakode",
+    "calories_per_100g": 292.0,
+    "protein_per_100g": 7.1,
+    "carbs_per_100g": 29.8,
+    "fat_per_100g": 16.2,
+    "default_portion_g": 100.0
+  },
+  "pav_bhaji": {
+    "class_name": "pav_bhaji",
+    "display_name": "Pav Bhaji",
+    "calories_per_100g": 186.0,
+    "protein_per_100g": 4.5,
+    "carbs_per_100g": 25.4,
+    "fat_per_100g": 7.3,
+    "default_portion_g": 250.0
+  },
+  "pizza": {
+    "class_name": "pizza",
+    "display_name": "Pizza",
+    "calories_per_100g": 266.0,
+    "protein_per_100g": 11.4,
+    "carbs_per_100g": 33.0,
+    "fat_per_100g": 9.8,
+    "default_portion_g": 160.0
+  },
+  "samosa": {
+    "class_name": "samosa",
+    "display_name": "Samosa",
+    "calories_per_100g": 308.0,
+    "protein_per_100g": 4.8,
+    "carbs_per_100g": 32.5,
+    "fat_per_100g": 17.8,
+    "default_portion_g": 100.0
+  },
+  "dal_tadka": {
+    "class_name": "dal_tadka",
+    "display_name": "Dal Tadka",
+    "calories_per_100g": 118.0,
+    "protein_per_100g": 6.4,
+    "carbs_per_100g": 15.8,
+    "fat_per_100g": 3.2,
+    "default_portion_g": 200.0
+  },
+  "steamed_rice": {
+    "class_name": "steamed_rice",
+    "display_name": "Steamed Rice",
+    "calories_per_100g": 130.0,
+    "protein_per_100g": 2.7,
+    "carbs_per_100g": 28.2,
+    "fat_per_100g": 0.3,
+    "default_portion_g": 180.0
+  },
+  "curd_dahi": {
+    "class_name": "curd_dahi",
+    "display_name": "Curd (Dahi)",
+    "calories_per_100g": 60.0,
+    "protein_per_100g": 3.1,
+    "carbs_per_100g": 4.0,
+    "fat_per_100g": 3.3,
+    "default_portion_g": 120.0
+  },
+  "boiled_eggs": {
+    "class_name": "boiled_eggs",
+    "display_name": "Boiled Eggs",
+    "calories_per_100g": 155.0,
+    "protein_per_100g": 12.6,
+    "carbs_per_100g": 1.1,
+    "fat_per_100g": 10.6,
+    "default_portion_g": 100.0
+  },
+  "roasted_chana": {
+    "class_name": "roasted_chana",
+    "display_name": "Roasted Chana",
+    "calories_per_100g": 369.0,
+    "protein_per_100g": 22.5,
+    "carbs_per_100g": 58.0,
+    "fat_per_100g": 5.2,
+    "default_portion_g": 50.0
+  }
+}
